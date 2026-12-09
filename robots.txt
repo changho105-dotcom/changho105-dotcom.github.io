@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://changho105-dotcom.github.io/permit-bridge/sitemap.xml
