@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "io.github.changho105_dotcom.twa",
-        "sha256_cert_fingerprints": ["4A:34:0C:9B:B7:70:10:62:3A:50:EA:99:A7:4D:1B:91:00:E1:6E:12:37:ED:6F:2A:D3:BE:63:CD:B0:66:B9:3D"]
+        "sha256_cert_fingerprints": ["4A:34:0C:9B:B7:70:10:62:3A:50:EA:99:A7:4D:1B:91:00:E1:6E:12:37:ED:6F:2A:D3:BE:63:CD:B0:66:B9:3D", "34:4A:63:4E:2E:CA:85:9B:BD:60:E7:D4:E3:69:4B:68:07:0E:EB:1E:A1:B4:8B:05:27:34:B5:93:6B:4D:05:23"]
       }
     }]
